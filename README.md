@@ -5,6 +5,8 @@ An English fan translation of *PlayStation Comic: Space Adventure Cobra - The Ps
 PlayStation, by **shadwolf-labs**. The game shows Buichi Terasawa's manga page by page and panel by panel, with sound,
 music and movies. This volume has chapters 9 to 16, the second half of the story.
 
+**Also known as:** PlayStation Comic: Cobra - The Psychogun Vol. 2. **Platform:** PlayStation (PS1 / PSX).
+
 **Current version: 1.0.** Download it from [Releases](../../releases/latest).
 
 ## Screenshots
