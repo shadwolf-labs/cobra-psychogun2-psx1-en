@@ -1,0 +1,248 @@
+{
+ "title": [
+  "Translation by shadwolf-labs",
+  194
+ ],
+ "balloon": "WHAT|KIND OF|INFORMATION|DO YOU|DESIRE...?",
+ "option": [
+  [
+   62,
+   22,
+   "SOUND EFFECTS"
+  ],
+  [
+   86,
+   22,
+   "SYSTEM SOUNDS"
+  ],
+  [
+   110,
+   22,
+   "AUTO-PLAY"
+  ],
+  [
+   134,
+   22,
+   "PAGE ICON"
+  ],
+  [
+   157,
+   22,
+   "PAGE NUMBER"
+  ],
+  [
+   181,
+   22,
+   "MISS MADOW'S ROOM"
+  ],
+  [
+   204,
+   22,
+   "TITLE SCREEN"
+  ]
+ ],
+ "ency": {
+  "0": {
+   "title": "Cobra",
+   "rect": [
+    271,
+    15,
+    191,
+    209
+   ],
+   "text": "An old-school pirate who roams the galaxy: Galaxy Patrol Criminal No. 330. For his superhuman toughness and incredible stamina, he is called \"the Immortal Man.\"\nWhile stealing a jewel from a museum in New York, he ran into a Guild raid and rescued Utopia, who happened to be there. Now he travels with her, out for revenge on the Guild.",
+   "black": 0
+  },
+  "1": {
+   "title": "Psychogun",
+   "rect": [
+    30,
+    16,
+    202,
+    175
+   ],
+   "text": "Built by the master gunsmith Tesshin Shiranui. It amplifies the power of the mind into a mighty burst of energy. Just think of hitting the target: there is no trigger to pull, so its shots are swift and precise. They can even bend in flight to follow the target.",
+   "black": 1
+  },
+  "2": {
+   "title": "The Turtle",
+   "rect": [
+    276,
+    98,
+    201,
+    100
+   ],
+   "text": "Built by old Jingoro of the planet Rifle, who had the finest skills in the universe but spent all his time hunting for gold. It boasts the greatest speed in space.",
+   "black": 0
+  },
+  "6": {
+   "title": "Lady",
+   "rect": [
+    239,
+    24,
+    201,
+    85
+   ],
+   "text": "Cobra's partner. A top-class armaroid, built from blueprints left by the ancient Martians. Her measurements, from the top: 88-60-89.",
+   "black": 0
+  },
+  "7": {
+   "title": "Utopia Moore",
+   "rect": [
+    68,
+    24,
+    202,
+    116
+   ],
+   "text": "By discovering the secret of creation, she became a target of the Guild. Cornered by Golden Dog at her laboratory, she was saved by Cobra, and has traveled with him ever since.",
+   "black": 0
+  },
+  "8": {
+   "title": "Golden Dog",
+   "rect": [
+    46,
+    47,
+    200,
+    70
+   ],
+   "text": "A member of the Pirate Guild. Current mission: to get \"the secret of creation\" from Dr. Utopia.",
+   "black": 0
+  },
+  "9": {
+   "title": "Cyber Wolves",
+   "rect": [
+    199,
+    16,
+    203,
+    85
+   ],
+   "text": "Golden Dog's pets. Utterly obedient, they attack any target on command, even at the risk of their own lives.",
+   "black": 0
+  },
+  "10": {
+   "title": "Count Cliff Bold",
+   "rect": [
+    49,
+    31,
+    201,
+    145
+   ],
+   "text": "The lord who rules the equatorial region of Mars. His domain covers 300 km in every direction, and he is known as one of the most distinguished men on Mars.\nBut behind that mask, he is a Pirate Guild boss who traffics in drugs.",
+   "black": 0
+  },
+  "11": {
+   "title": "Crystal Boy",
+   "rect": [
+    272,
+    37,
+    201,
+    115
+   ],
+   "text": "A cyborg with a body of Live Crystal, and the very man who cut off Cobra's left arm. He in turn lost his flesh-and-blood body fighting Cobra, and became a cyborg.",
+   "black": 0
+  },
+  "12": {
+   "title": "Dimension Sub",
+   "rect": [
+    35,
+    115,
+    201,
+    85
+   ],
+   "text": "Golden Dog's giant space submarine. It dives out of normal space and travels through another dimension: truly a battleship that can vanish.",
+   "black": 1
+  },
+  "15": {
+   "title": "Pirate Guild",
+   "rect": [
+    31,
+    17,
+    201,
+    205
+   ],
+   "text": "A gigantic evil organization. Piracy, arms dealing, making illegal drugs: it does it all.\nIt will stop at nothing for profit, even goading two nations into war to sell them weapons. Such cruelty is unforgivable to Cobra, an old-school pirate. It is also the target of his revenge for the murder of the Royal sisters.",
+   "black": 0
+  },
+  "16": {
+   "title": "Wheel Buffalo",
+   "rect": [
+    32,
+    18,
+    201,
+    145
+   ],
+   "text": "Animals whose bodies evolved into the shape of wheels, to run faster over the dry, hardened ground of Mars.\nThey are normally gentle grass-eaters, but when they sense danger they form huge herds and stampede across the plains at 150 km/h.",
+   "black": 0
+  },
+  "17": {
+   "title": "Duck, Kai, Miguel and Pushin",
+   "rect": [
+    37,
+    17,
+    206,
+    190
+   ],
+   "text": "Golden Dog hired them as engineers, but once they had finished the Dimension Sub, he fed them to the Bagworms. Miguel, sadly, was digested, but Cobra saved the other three. To repay him, they gave the Turtle the power to travel through dimensions, so that it could take on Golden Dog.",
+   "black": 0,
+   "also": [
+    [
+     37,
+     17,
+     292,
+     13
+    ]
+   ]
+  },
+  "18": {
+   "title": "Red Bone",
+   "rect": [
+    31,
+    32,
+    202,
+    100
+   ],
+   "text": "Commander of the Pirate Guild's solar system forces.\nHe ordered Golden Dog to obtain \"the secret of creation,\" and oversees his work.",
+   "black": 0
+  },
+  "19": {
+   "title": "The Royal Sisters",
+   "rect": [
+    269,
+    27,
+    202,
+    160
+   ],
+   "text": "Jane, Catherine and Dominique, the three sisters Cobra once loved. They were the daughters of Captain Nelson, a pirate he looked up to, and each had one color layer of the map to his treasure tattooed on her back. The Pirate Guild, after that treasure, took all three of their lives.",
+   "black": 0
+  },
+  "20": {
+   "title": "Cosmic Egg",
+   "rect": [
+    63,
+    63,
+    201,
+    55
+   ],
+   "text": "A legendary egg, said to hold the secret of creation sealed inside it.",
+   "black": 0
+  }
+ },
+ "names": [
+  "Cobra",
+  "Psychogun",
+  "Lady",
+  "The Turtle",
+  "Utopia Moore",
+  "Golden Dog",
+  "Cyber Wolves",
+  "Count Cliff Bold",
+  "Crystal Boy",
+  "Dimension Sub",
+  "Pirate Guild",
+  "Red Bone",
+  "Royal Sisters",
+  "Wheel Buffalo",
+  "Duck, Kai, Miguel, Pushin",
+  "Cosmic Egg"
+ ]
+}
